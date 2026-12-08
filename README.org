@@ -1,0 +1,7 @@
+* Humidity-Sensor
+
+This is the ESP32 implementation of a humidity and temperature tracker using an HCD1080. This is an accompying project to this [[https://github.com/CodyBense/environment-tracker-darwin][project]].
+
+* Part List
+1. ESP32
+2. HDC1080
