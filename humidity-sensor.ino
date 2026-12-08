@@ -7,7 +7,7 @@
 const char WIFI_SSID[] = "APT-10-307";
 const char WIFI_PASSWORD[] = "eggsborn70";
 
-String HOST_NAME = "192.168.1.245:8001";
+String HOST_NAME = "192.168.1.232:8001";
 String PATH_NAME = "/api/env";
 String serverName = "http://192.168.1.247:8001/api/env";
 
